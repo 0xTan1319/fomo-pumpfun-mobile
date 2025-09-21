@@ -1,9 +1,9 @@
 import { Image } from 'expo-image';
 import { Platform, StyleSheet } from 'react-native';
 
+import AppText from '@/components/AppText';
 import { HelloWave } from '@/components/hello-wave';
 import ParallaxScrollView from '@/components/parallax-scroll-view';
-import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { Link } from 'expo-router';
 
@@ -18,28 +18,28 @@ export default function HomeScreen() {
         />
       }>
       <ThemedView style={styles.titleContainer}>
-        <ThemedText type="title">Welcome!</ThemedText>
+        <AppText type="title">Welcome!</AppText>
         <HelloWave />
       </ThemedView>
       <ThemedView style={styles.stepContainer}>
-        <ThemedText type="subtitle">Step 1: Try it</ThemedText>
-        <ThemedText>
-          Edit <ThemedText type="defaultSemiBold">app/(tabs)/index.tsx</ThemedText> to see changes.
+        <AppText type="subtitle">Step 1: Try it</AppText>
+        <AppText>
+          Edit <AppText type="defaultSemiBold">app/(tabs)/index.tsx</AppText> to see changes.
           Press{' '}
-          <ThemedText type="defaultSemiBold">
+          <AppText type="defaultSemiBold">
             {Platform.select({
               ios: 'cmd + d',
               android: 'cmd + m',
               web: 'F12',
             })}
-          </ThemedText>{' '}
+          </AppText>{' '}
           to open developer tools.
-        </ThemedText>
+        </AppText>
       </ThemedView>
       <ThemedView style={styles.stepContainer}>
         <Link href="/modal">
           <Link.Trigger>
-            <ThemedText type="subtitle">Step 2: Explore</ThemedText>
+            <AppText type="subtitle">Step 2: Explore</AppText>
           </Link.Trigger>
           <Link.Preview />
           <Link.Menu>
@@ -60,19 +60,19 @@ export default function HomeScreen() {
           </Link.Menu>
         </Link>
 
-        <ThemedText>
+        <AppText>
           {`Tap the Explore tab to learn more about what's included in this starter app.`}
-        </ThemedText>
+        </AppText>
       </ThemedView>
       <ThemedView style={styles.stepContainer}>
-        <ThemedText type="subtitle">Step 3: Get a fresh start</ThemedText>
-        <ThemedText>
+        <AppText type="subtitle">Step 3: Get a fresh start</AppText>
+        <AppText>
           {`When you're ready, run `}
-          <ThemedText type="defaultSemiBold">npm run reset-project</ThemedText> to get a fresh{' '}
-          <ThemedText type="defaultSemiBold">app</ThemedText> directory. This will move the current{' '}
-          <ThemedText type="defaultSemiBold">app</ThemedText> to{' '}
-          <ThemedText type="defaultSemiBold">app-example</ThemedText>.
-        </ThemedText>
+          <AppText type="defaultSemiBold">npm run reset-project</AppText> to get a fresh{' '}
+          <AppText type="defaultSemiBold">app</AppText> directory. This will move the current{' '}
+          <AppText type="defaultSemiBold">app</AppText> to{' '}
+          <AppText type="defaultSemiBold">app-example</AppText>.
+        </AppText>
       </ThemedView>
     </ParallaxScrollView>
   );
